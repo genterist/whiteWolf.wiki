@@ -5,7 +5,7 @@ According to the Center for Disease Control (CDC), HAIs are infections that pati
 
 "Critical Issues in Healthcare Environments" _ Cohen2009
 
-Our team spent an entire one month researching on the issue and conclude that
+Our team performed issue research and conclude that:
 
 1. We need to change the culture of how we perceive and react to HAI. Instead of confirming HAI, we need to **focus more on predicting HAI**. With prediction and early prevention, the chance of being investigated and/or being sued is much lesser than the case of a confirmed HAI. With that as an incentive, we believe more people will be more willing to participate in the data colection process. In a long run, it will also increase the speed of patient flow resulting in higher revenue for the institution and lesser work load for nurses.
 2. Instead of statistical data, we need to focus more on gathering **contextual** data. We believe it is not harder to design a system that can identify abnormalities in contextual data when compared to a system designed for statistical data. Understand the context of an incident can also be very beneficial to many stakeholders. The policy makers will be able to make adjustments to policies and work flows. Helpful contextual data may also help nursees to defend themselves in court cases.
@@ -32,12 +32,29 @@ The threat map application utilizes data as a surveillance method to reduce HAI 
 [![Features](https://cloud.githubusercontent.com/assets/21042389/23274877/61293f68-f9d2-11e6-8ef3-4161041094d0.png)](https://www.youtube.com/watch?v=86cTLcC28yk)
 
 ## How we built it
+* Precision tracking system data feeds will be processed by its api (PoZyx and its python api).
+* Data will the be presented in our mobile client (Android and iOS) and web dashboard
+* We use IBM cloud stack of Cloudant DB + Express + Node.JS + MobileFirst/Mobile UI builder
+* Agile method was used with tool chain of
+[IBM control interface + Github] --> [IBM Build] --> [Sauce labs/tests] --> [Deploy]
 
 ## Challenges we ran into
+[![IBM cloud issues](https://s13.postimg.org/70m0irq1j/16807327_10154452750098995_4978137719176985651_n.jpg)](https://postimg.org/image/rkquh95sj/)
+
+We started coding our project in beginning of February (our team was formed in January and we spent that month on issue research). Unfortunately, IBM cloud was scheduled to undergo several major changes including but not limited to the upgrading of its entire Cloud Foundry's architecture (https://www.ibm.com/blogs/bluemix/2016/11/bluemix-cloud-foundry-upgrading-dea-diego-architecture/). Our team was having issues (sometimes even cannot access the cloud control interfaces) making changes to our projects.
+
+We also have to deal with the learning curve since this is the first time we use IBM's cloud service and implement an entire project on the cloud. 
 
 ## Accomplishments that we're proud of
+We are most proud of the results of our issue research. We are not in the healthcare industry but through literature reviews, performing our own user surveys, we were able to identify the issue, understand the root causes of it and form our own conclusions on what need to be done differently.
+
+We are also proud of how fast our team went from almost zero knowledge with IBM cloud to a good enough demo considering we are all master candidates with heavy academic workload and schedules.
 
 ## What we learned
+* We got hands on experience on automatic execution of tool chains (build, test and deployment were automated and executed right away after each time new codes were committed)
+* We learned about new features of IBM cloud
+* We learned to be more flexible when working with each other (considering the time limit and the issues we faced)
+* We learned about Hospital Acquired Infection - a hot topic in health care industry
 
 ## What's next for White Wolf
 

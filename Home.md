@@ -41,9 +41,9 @@ The threat map application utilizes data as a surveillance method to reduce HAI 
 ## Challenges we ran into
 [![IBM cloud issues](https://s13.postimg.org/70m0irq1j/16807327_10154452750098995_4978137719176985651_n.jpg)](https://postimg.org/image/rkquh95sj/)
 
-We started coding our project in beginning of February (our team was formed in January and we spent that month on issue research). Unfortunately, IBM cloud was scheduled to undergo several major changes including but not limited to the upgrading of its entire Cloud Foundry's architecture (https://www.ibm.com/blogs/bluemix/2016/11/bluemix-cloud-foundry-upgrading-dea-diego-architecture/). Our team was having issues (sometimes even cannot access the cloud control interfaces) making changes to our projects.
+* We started coding our project in beginning of February (our team was formed in January and we spent that month on issue research). Unfortunately, IBM cloud was scheduled to undergo several major changes including but not limited to the upgrading of its entire Cloud Foundry's architecture (https://www.ibm.com/blogs/bluemix/2016/11/bluemix-cloud-foundry-upgrading-dea-diego-architecture/). Our team was having issues (sometimes even cannot access the cloud control interfaces) making changes to our projects.
 
-We also have to deal with the learning curve since this is the first time we use IBM's cloud service and implement an entire project on the cloud. 
+* We also have to deal with the learning curve since this is the first time we use IBM's cloud service and implement an entire project on the cloud. 
 
 ## Accomplishments that we're proud of
 We are most proud of the results of our issue research. We are not in the healthcare industry but through literature reviews, performing our own user surveys, we were able to identify the issue, understand the root causes of it and form our own conclusions on what need to be done differently.
